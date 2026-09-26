@@ -47,7 +47,7 @@ public class StudentController {
         return ResponseEntity.status(HttpStatus.OK).body(updateResponseStudentDto) ;
     }
 
-    @DeleteMapping("/{id}")
+    @DeleteMapping("/soft-delete/{id}")
     public ResponseEntity<String> softDelete(@PathVariable Long id){
         studentService.softDelete(id) ;
         return ResponseEntity.status(HttpStatus.NO_CONTENT).build() ;
